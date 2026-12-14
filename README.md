@@ -15,6 +15,9 @@
 
 ## 🚀 Projects
 
+- [Pharmacy_Management_System](https://github.com/Mohamad-Omar-Aboghalon/Pharmacy-Management-System-analysis-and-design)
+ analysis and design for a Pharmacy Management System.[live Demo](https://mohamad-omar-aboghalon.github.io/Pharmacy-Management-System-analysis-and-design/)
+
 - [Metro Passenger Information Display System](https://github.com/Mohamad-Omar-Aboghalon/Metro-Passenger-Display-System)
  Python Tkinter desktop application simulating a metro passenger display. 
 

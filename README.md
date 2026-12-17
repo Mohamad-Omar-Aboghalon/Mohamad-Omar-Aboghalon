@@ -19,7 +19,7 @@
  analysis and design for a Pharmacy Management System.[live Demo](https://mohamad-omar-aboghalon.github.io/Pharmacy-Management-System-analysis-and-design/)
 
 - [Metro Passenger Information Display System](https://github.com/Mohamad-Omar-Aboghalon/Metro-Passenger-Display-System)
- Python Tkinter desktop application simulating a metro passenger display. 
+ Python Tkinter desktop application simulating a metro passenger display. [live Demo](https://mohamad-omar-aboghalon.github.io/Metro-Passenger-Display-System/)
 
 - [Numerical-Analysis-Solver](https://github.com/Mohamad-Omar-Aboghalon/Numerical-Analysis-Solver)
  numerical methods solver built with plain HTML, CSS, and JavaScript. [live Demo](https://mohamad-omar-aboghalon.github.io/Numerical-Analysis-Solver/)
